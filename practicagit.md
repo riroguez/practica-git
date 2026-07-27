@@ -1,2 +1,3 @@
 # Inicio Práticas 
-Participantes: Geovanny Rios
+Participantes: Geovanny Rios, Gina Calderon
+
