@@ -1,2 +1,2 @@
 # Inicio Práticas 
-Participantes: Geovanny Rios
+Participantes: Geovanny Rios, Dayana Simbaña
